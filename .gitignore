@@ -1,0 +1,26 @@
+# Python缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 训练结果（太大，不需要上传）
+runs/
+night_logs/
+outputs/
+
+# 模型文件太大？（best.pt 6MB可传，其他不传）
+# 如果不想上传模型，取消下面注释
+# *.pt
+
+# IDE配置
+.idea/
+.vscode/
+*.iml
+
+# 虚拟环境
+venv/
+env/
+.venv/
+
+# 日志文件
+*.log
